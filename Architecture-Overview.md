@@ -1,4 +1,3 @@
-# Architecture Overview
 
 ## System Design
 
