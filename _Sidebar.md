@@ -1,7 +1,7 @@
 ## Future Features
 
 ### Q2 2026
-- **Feature A**: Description of feature A
+- ** Enhanced Content Generation: 
 - **Feature B**: Description of feature B
 
 ### Q3 2026
