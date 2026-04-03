@@ -1,6 +1,6 @@
 ## Future Features
 
-### upcoming features
+### Upcoming Features
 - **Enhanced Content Generation**
 - **Analytics & Intelligence**
 
