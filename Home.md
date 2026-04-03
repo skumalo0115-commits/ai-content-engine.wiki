@@ -5,7 +5,7 @@ Welcome to the **AI Content Engine (ACE)** wiki! This is your comprehensive guid
 ## 📚 Quick Navigation
 
 - **[Getting Started](https://github.com/skumalo0115-commits/ai-content-engine/wiki/1.-Getting-Started)** – Set up ACE locally in minutes
-- **[Architecture Overview](Architecture-Overview)** – Understand the system design
+- **[Architecture Overview](https://github.com/skumalo0115-commits/ai-content-engine/wiki/2.-Architecture-Overview)** – Understand the system design
 - **[API Reference](API-Reference)** – Detailed endpoint documentation
 - **[Configuration Guide](Configuration-Guide)** – Environment variables and setup
 - **[Deployment](Deployment)** – Deploy to production
