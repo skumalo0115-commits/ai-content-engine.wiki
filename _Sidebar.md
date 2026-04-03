@@ -1,12 +1,8 @@
 ## Future Features
 
-### Q2 2026
+### upcoming features
 - **Enhanced Content Generation**
 - **Analytics & Intelligence**
-
-### Q3 2026
-- **Integrations**
-- **Feature D**: Description of feature D
 
 ## Development Plans
 - Continuous improvement of existing functionalities.
